@@ -1,0 +1,6 @@
+patient_id,hospital,department,visit_date,wait_time_minutes,priority_level,status
+1001,Toronto General,Emergency,2025-01-01 08:10:00,45,High,Completed
+1002,Toronto General,Cardiology,2025-01-01 09:00:00,15,Low,Completed
+1003,Mount Sinai,Emergency,2025-01-01 09:30:00,120,Critical,Completed
+1004,Sunnybrook,Orthopedics,2025-01-01 10:15:00,35,Medium,Pending
+1005,Sunnybrook,Emergency,2025-01-01 10:45:00,75,High,Completed
